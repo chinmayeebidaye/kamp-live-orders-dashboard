@@ -84,7 +84,7 @@ All 25% discounts on completed orders were on Paint Marker 12 Pack, between abou
 - **Bad numbers stop the script.** Text in `qty` or `discount` causes an error instead of removing the row.
 - **Blank formula cells in a preview?** Open the workbook in Excel so it can calculate them.
 
-## Future work: interactive dashboard
+## Future work that could be implemented: interactive dashboard
 
 Not built yet. Ideas for it:
 
